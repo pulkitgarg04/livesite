@@ -1,7 +1,7 @@
 # Livesite
 ![Made with TypeScript](https://img.shields.io/badge/Made%20with-TypeScript-007acc.svg)
 
-![Livesite](https://socialify.git.ci/pulkitgarg04/livesite/image?font=Raleway&language=1&name=1&owner=1&stargazers=1&theme=Auto)
+![Livesite](https://socialify.git.ci/pulkitgxrg/livesite/image?font=Raleway&language=1&name=1&owner=1&stargazers=1&theme=Auto)
 
 A simple web application that allows users to edit, update, and preview HTML, CSS, and JavaScript code. This project is built with Next.js and provides a user-friendly interface for managing site details, such as title, slug, description, and code content.
 
@@ -19,7 +19,7 @@ Ensure you have the following installed:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/pulkitgarg04/livesite.git
+git clone https://github.com/pulkitgxrg/livesite.git
 cd livesite
 ```
 
